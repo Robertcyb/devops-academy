@@ -1,72 +1,29 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; base-uri 'none'">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#132a28">
-  <title>DevOps Academy · Kubernetes 排障</title>
-  <link rel="manifest" href="./manifest.json">
-  <link rel="icon" type="image/png" href="./icons/icon-192.png">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./questions.js" defer></script>
-  <script src="./app.js" defer></script>
-</head>
-<body>
-  <main>
-    <header>
-      <p class="brand">DevOps Academy</p>
-      <h1>Kubernetes 排障练习</h1>
-      <div class="status">
-        <span id="offline" role="status">离线准备：正在检查</span>
-        <span id="persisted" role="status">持久存储：正在检查</span>
-      </div>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17191d">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="./icons/icon-192.png" type="image/png">
+    <title>DevOps Academy · 排障练习</title>
+    <script type="module" crossorigin src="/devops-academy/assets/index-Bt64LMoc.js"></script>
+    <link rel="stylesheet" crossorigin href="/devops-academy/assets/index-CRV7frRN.css">
+  </head>
+  <body>
+    <header class="masthead">
+      <a class="brand" href="#home"><span class="mark" aria-hidden="true">›_</span>DevOps <span>Academy</span></a>
+      <span class="network" id="network" role="status"></span>
     </header>
-
-    <section aria-labelledby="question" id="practice">
-      <nav aria-label="选择题目">
-        <div class="progress">
-          <p id="progress"></p>
-          <a href="#records">答题记录</a>
-        </div>
-        <div id="topics"></div>
-      </nav>
-      <h2 id="question" tabindex="-1"></h2>
-      <p id="scenario"></p>
-      <ul id="evidence" class="evidence"></ul>
-      <form id="quiz">
-        <fieldset>
-          <legend id="prompt"></legend>
-          <div id="options"></div>
-        </fieldset>
-        <div class="actions">
-          <button type="submit" id="submit" disabled>提交答案</button>
-          <button type="button" id="redo" class="secondary" hidden>重做本题</button>
-        </div>
-      </form>
-
-      <div id="result" class="result" hidden>
-        <h3 id="result-title" tabindex="-1">答案与解析</h3>
-        <p id="score"></p>
-        <p id="correct-answer"></p>
-        <p id="explanation"></p>
-        <h4>排查步骤</h4>
-        <ol id="steps"></ol>
-      </div>
-
-      <div class="pager" aria-label="相邻题目">
-        <button type="button" id="previous" class="secondary">上一题</button>
-        <button type="button" id="next" class="secondary">下一题</button>
-      </div>
-    </section>
-
-    <section aria-labelledby="history-title" id="records">
-      <h2 id="history-title">答题记录</h2>
-      <p id="storage-status" role="status" hidden></p>
-      <p id="empty">暂无答题记录。</p>
-      <ol id="history" reversed></ol>
-    </section>
-    <noscript><p>请启用 JavaScript 以加载题库和答题记录。</p></noscript>
-  </main>
-</body>
+    <div id="notices" class="notices" aria-live="polite"></div>
+    <main id="app"></main>
+    <nav class="nav" aria-label="主导航">
+      <a href="#home"><span aria-hidden="true">⌂</span>首页</a>
+      <a href="#bank"><span aria-hidden="true">▤</span>题库</a>
+      <a href="#wrong"><span aria-hidden="true">◇</span>错题本</a>
+      <a href="#records"><span aria-hidden="true">≡</span>记录</a>
+    </nav>
+    <noscript><p class="noscript">请启用 JavaScript 加载题库。</p></noscript>
+  </body>
 </html>
